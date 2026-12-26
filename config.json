@@ -1,0 +1,12 @@
+{
+  "environment": "pilot",
+  "caseSource": "manual",
+  "apiBaseUrl": null,
+  "submitMode": "demo",
+  "features": {
+    "extraRights": true,
+    "staffScreen": true,
+    "laundry": false
+  },
+  "extraRightsUrl": null
+}

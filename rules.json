@@ -1,0 +1,171 @@
+{
+  "version": "2026-08-01.1",
+  "effectiveFrom": "2026-08-01",
+  "verifiedOn": "2026-12-26",
+  "approvedBy": null,
+  "appliesTo": "זכאות שנקבעה החל מ-1.11.2018",
+  "pointsToLevel": [
+    {
+      "min": 2.5,
+      "max": 3,
+      "level": 1
+    },
+    {
+      "min": 3.5,
+      "max": 4.5,
+      "level": 2
+    },
+    {
+      "min": 5,
+      "max": 6,
+      "level": 3
+    },
+    {
+      "min": 6.5,
+      "max": 7.5,
+      "level": 4
+    },
+    {
+      "min": 8,
+      "max": 9,
+      "level": 5
+    },
+    {
+      "min": 9.5,
+      "max": 10.5,
+      "level": 6
+    }
+  ],
+  "levels": {
+    "1": {
+      "units": {
+        "israeli": 5.5,
+        "foreign": 5.5
+      },
+      "servicesOnlyUnits": 9,
+      "unitValue": 310.5,
+      "fullCash": {
+        "israeli": 1708,
+        "foreign": 1708
+      }
+    },
+    "2": {
+      "units": {
+        "israeli": 10,
+        "foreign": 10
+      },
+      "unitValue": 248.4,
+      "fullCash": {
+        "israeli": 2484,
+        "foreign": 2484
+      }
+    },
+    "3": {
+      "units": {
+        "israeli": 17,
+        "foreign": 14
+      },
+      "unitValue": 248.4,
+      "fullCash": {
+        "israeli": 4223,
+        "foreign": 3478
+      }
+    },
+    "4": {
+      "units": {
+        "israeli": 21,
+        "foreign": 18
+      },
+      "unitValue": 248.4,
+      "fullCash": {
+        "israeli": 5217,
+        "foreign": 4471
+      }
+    },
+    "5": {
+      "units": {
+        "israeli": 26,
+        "foreign": 22
+      },
+      "unitValue": 248.4,
+      "fullCash": {
+        "israeli": 6458,
+        "foreign": 5465
+      }
+    },
+    "6": {
+      "units": {
+        "israeli": 30,
+        "foreign": 26
+      },
+      "unitValue": 248.4,
+      "fullCash": {
+        "israeli": 7452,
+        "foreign": 6458
+      }
+    }
+  },
+  "incomeReducedFactor": 0.5,
+  "partialCash": {
+    "selfServeMaxUnits": 4,
+    "approvalFraction": 0.3333333333333333,
+    "rounding": "ceil",
+    "stepUnits": 1
+  },
+  "services": {
+    "dayCenter": {
+      "unitsPerDay": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2.75,
+        "5": 2.75,
+        "6": 2.75
+      },
+      "maxDays": 5,
+      "copayPerVisit": 15
+    },
+    "community": {
+      "units": 0.5,
+      "includesPanicButton": true,
+      "availability": "partial"
+    },
+    "panicBasic": {
+      "units": 0.25
+    },
+    "panicExtended": {
+      "units": 0.5
+    },
+    "laundry": {
+      "unitsPerPickup": 0.25,
+      "kgPerPickup": 5,
+      "maxPickupsPerMonth": 10,
+      "availability": "partial"
+    },
+    "absorbents": {
+      "mode": "reserve",
+      "stepUnits": 0.25,
+      "defaultUnits": 0.5,
+      "maxUnits": 3
+    }
+  },
+  "links": {
+    "levels": "https://www.btl.gov.il/benefits/Long_Term_Care/benefit_level/Pages/default.aspx",
+    "officialCalculator": "https://www.btl.gov.il/Simulators/SiudCalculators/Pages/siudprogram.aspx",
+    "cash": "https://www.btl.gov.il/benefits/Long_Term_Care/Pages/money.aspx",
+    "personalArea": "https://ps.btl.gov.il/",
+    "providers": "https://www.btl.gov.il/Simulators/SiudCalculators/Pages/IturNotneySherutim.aspx",
+    "certificate": "https://www.btl.gov.il/benefits/Long_Term_Care/Pages/TeudatZcayLgimlatSioud.aspx",
+    "survivors": "https://www.btl.gov.il/benefits/Long_Term_Care/Pages/nitzoleShoaa.aspx",
+    "appeal": "https://www.btl.gov.il/benefits/Long_Term_Care/Pages/reevaluate.aspx",
+    "choiceForm": "https://www.btl.gov.il/טפסים%20ואישורים/forms/Long_Term_Care_forms/Pages/default.aspx",
+    "sendDocuments": "https://b2b.btl.gov.il/BTL.ILG.Payments/DocumentsInfo.aspx",
+    "branches": "https://www.btl.gov.il/snifim/Pages/default.aspx",
+    "digitalCertificate": "https://b2b.btl.gov.il/BTL.ILG.Payments/TeudatSiudInfo.aspx",
+    "accessibilityStatement": null
+  },
+  "phone": {
+    "nursing": "*2637",
+    "hours": "ימים ראשון עד חמישי, 8:00 עד 17:00"
+  }
+}
